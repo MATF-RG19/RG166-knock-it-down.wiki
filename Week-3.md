@@ -10,7 +10,7 @@
 - managed shadows/lightning on textures
 - cat got a tail (cut 2 torus and ball at the end)
 
-**Plan for next week:**
+**Next week plan:**
 
 - cat's face
 - animation starters
