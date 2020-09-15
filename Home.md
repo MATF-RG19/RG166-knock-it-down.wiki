@@ -1,1 +1,3 @@
-Welcome to the RG166-knock-it-down wiki!
+**Welcome to the Knock It Down wiki!**
+
+**Progress reports can be accessed via sidebars.**
