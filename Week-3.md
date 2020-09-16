@@ -1,5 +1,3 @@
-# Week 3
-
 **Done:**
 
 - added short description in README file
