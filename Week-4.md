@@ -1,5 +1,3 @@
-# Week 4
-
 **Done:**
 
 - cat has a face (I've cut 2 torus in half for mouth and 2 torus + sphere for eyes)
