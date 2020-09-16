@@ -2,10 +2,10 @@
 
 **Done:**
 
-- added short description
+- added short description in README file
 - added manual/how to install and play
 - I've decided to use tetrahedron for ears so now they have shading
-- added texture loading system
+- added texture loading system (code taken from class)
 - platform and cat have a texture
 - managed shadows/lightning on textures
 - cat got a tail (cut 2 torus and ball at the end)
