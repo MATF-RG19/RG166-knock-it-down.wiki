@@ -1,5 +1,3 @@
-# Week 6
-
 **Done:**
 
 - fixed objects generation on random coordinates, works as intended
