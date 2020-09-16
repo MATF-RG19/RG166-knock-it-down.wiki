@@ -2,10 +2,10 @@
 
 **Done:**
 
-- cat has a face
-- running animation added
-- start/pause/reset buttons
-- parameters tweaked
+- cat has a face (I've cut 2 torus in half for mouth and 2 torus + sphere for eyes)
+- running animation added 
+- start/pause/reset on space/P/R
+- parameters tweaked, now everything looks semi realistic
 
 **Next week plan:**
 
