@@ -1,5 +1,3 @@
-# Week 5
-
 **Done:**
 - added visual menu state with short manual
 - scene is rotating when the menu is on.... for the aesthetics
